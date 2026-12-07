@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   validate-and-tag:
-    runs-on: [self-hosted, Linux, X64, default]
+    runs-on: [self-hosted, linux, X64, default]
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - name: Validate JSON/YAML configs
